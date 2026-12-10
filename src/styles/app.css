@@ -1,0 +1,73 @@
+/* Phần riêng của Gala – phần còn lại do Mantine (theme.js) đảm nhiệm.
+   Chỉ dùng biến trong tokens.css hoặc --mantine-color-*. */
+body { background: var(--color-bg); -webkit-font-smoothing: antialiased; min-width: 320px; }
+.num { font-variant-numeric: tabular-nums; }
+
+/* ---------- Header thương hiệu ---------- */
+.brand-header {
+  height: var(--header-h); background: var(--white);
+  border-bottom: 3px solid var(--color-accent); position: sticky; top: 0; z-index: 100;
+}
+.brand-logo { height: 30px; width: auto; display: block; }
+.brand-sep { width: 1px; height: 28px; background: var(--color-divider); }
+
+.live-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: currentColor; animation: pulse 1.4s infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1 } 50% { opacity: .3 } }
+
+/* ---------- Trang khán giả ---------- */
+.fo-page { min-height: 100vh; background: var(--gray-100); }
+.fo-hero { background-size: cover; background-position: center 30%; }
+.fo-body { margin-top: -12px; }
+.fo-card { box-shadow: var(--shadow-md); }
+.code-input { text-align: center; font-size: 22px !important; letter-spacing: 4px; font-weight: 700; }
+.code-input::placeholder { font-size: 15px; letter-spacing: 0; font-weight: 400; }
+.team-card { transition: border-color 120ms, background 120ms; }
+.team-card[data-checked] { border-color: var(--mantine-color-bidv-6); background: var(--mantine-color-bidv-0); }
+.team-card[data-locked] { opacity: .55; }
+.done-icon { box-shadow: var(--shadow-md); border: 4px solid var(--white); }
+.sticky-submit {
+  position: sticky; bottom: 0; z-index: 5;
+  margin: var(--sp-5) calc(-1 * var(--mantine-spacing-lg)) 0;
+  padding: var(--sp-4) var(--mantine-spacing-lg) calc(var(--sp-4) + env(safe-area-inset-bottom));
+  background: var(--white); border-top: 1px solid var(--color-divider);
+}
+
+/* ---------- Biểu đồ kết quả ---------- */
+.result-bars { display: flex; flex-direction: column; gap: 12px; }
+.rb-row { display: grid; grid-template-columns: minmax(120px, 38%) 1fr 44px; gap: 12px; align-items: center; }
+.rb-label { min-width: 0; }
+.rb-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.result-bars.xl { gap: 2.4vh; }
+.result-bars.xl .rb-row { grid-template-columns: minmax(220px, 38%) 1fr 100px; gap: 2vw; }
+.result-bars.xl .rb-name { white-space: normal; line-height: 1.15; }
+
+/* ---------- Đăng nhập BTC ---------- */
+.login-split { min-height: 100vh; display: grid; grid-template-columns: 1.1fr 1fr; background: var(--white); }
+.login-art { background-size: cover; background-position: center; padding: 48px; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; }
+.login-form { display: grid; place-items: center; padding: 32px; }
+.login-logo-mobile { display: none; margin-bottom: 24px; }
+
+/* ---------- Màn chiếu ---------- */
+.screen {
+  min-height: 100vh; display: flex; flex-direction: column; padding: 3vh 4vw; overflow: hidden;
+  background-size: cover; background-position: center; color: var(--white);
+}
+.screen-head img { height: 6vh; min-height: 36px; }
+.screen-body { flex: 1; display: flex; align-items: center; justify-content: center; }
+.big-clock { font-size: clamp(80px, 15vw, 250px); font-weight: 700; line-height: 1; color: var(--color-accent); margin: 2vh 0; letter-spacing: 2px; }
+.big-clock.urgent { color: var(--white); }
+.qr-card { background: var(--white); border-radius: var(--radius-xl); padding: 2vh; box-shadow: var(--shadow-lg); text-align: center; flex-shrink: 0; }
+.qr-card img { width: min(34vh, 28vw); height: auto; display: block; }
+.live-dot.dark { color: var(--bidv-teal-900); }
+.fs-btn { position: fixed; right: 12px; bottom: 12px; opacity: .25; background: transparent; border: 1px solid rgba(255,255,255,.5); color: var(--white); border-radius: var(--radius-md); padding: 6px 10px; cursor: pointer; }
+.fs-btn:hover { opacity: 1; }
+
+@media (max-width: 860px) {
+  .login-split { grid-template-columns: 1fr; }
+  .login-art { display: none; }
+  .login-logo-mobile { display: block; }
+}
+@media (max-width: 560px) {
+  .rb-row { grid-template-columns: minmax(90px, 40%) 1fr 36px; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

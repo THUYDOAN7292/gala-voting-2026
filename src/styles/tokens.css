@@ -1,0 +1,92 @@
+/* =====================================================================
+   GALA 2026 – Design tokens theo nhận diện BIDV
+   Nguồn màu: logo BIDV (Teal #006B68, Vàng #FFC62F) + giao diện BIDV Direct.
+   Quy tắc dùng: xem docs/QUY_CHUAN_THUONG_HIEU.md. KHÔNG dùng mã màu trực tiếp
+   trong component — luôn dùng biến dưới đây.
+   ===================================================================== */
+:root {
+  /* --- Màu thương hiệu --- */
+  --bidv-teal-900: #00302F;
+  --bidv-teal-800: #003F3D;
+  --bidv-teal-700: #00524F;
+  --bidv-teal-600: #006B68; /* MÀU CHÍNH – trùng logo */
+  --bidv-teal-500: #1A8582;
+  --bidv-teal-300: #7FB8B6;
+  --bidv-teal-100: #D9ECEB;
+  --bidv-teal-50:  #EEF6F6;
+
+  --bidv-gold-700: #B38300;
+  --bidv-gold-600: #E0A800;
+  --bidv-gold-500: #FFC62F; /* MÀU NHẤN – trùng logo */
+  --bidv-gold-200: #FFE7A3;
+  --bidv-gold-50:  #FFF8E5;
+
+  /* --- Trung tính (theo BIDV Direct) --- */
+  --gray-900: #1F2A2A; /* chữ chính */
+  --gray-700: #4A5656; /* chữ phụ */
+  --gray-500: #7A8585; /* chữ gợi ý, placeholder */
+  --gray-300: #D3D9D9; /* viền */
+  --gray-200: #E6EAEA; /* đường kẻ */
+  --gray-100: #F3F5F5; /* nền trang */
+  --white:    #FFFFFF;
+
+  /* --- Trạng thái (luôn đi kèm icon + chữ) --- */
+  --success-600: #12805C; --success-50: #E7F6EF;
+  --warning-600: #B25E00; --warning-50: #FFF4E0;
+  --danger-600:  #C62828; --danger-50:  #FDECEC;
+  --info-600:    #1565C0; --info-50:    #E8F1FC;
+
+  /* --- Vai trò ngữ nghĩa (component dùng các biến này) --- */
+  --color-primary:        var(--bidv-teal-600);
+  --color-primary-hover:  var(--bidv-teal-700);
+  --color-primary-press:  var(--bidv-teal-800);
+  --color-primary-soft:   var(--bidv-teal-50);
+  --color-accent:         var(--bidv-gold-500);
+  --color-accent-soft:    var(--bidv-gold-50);
+  --color-text:           var(--gray-900);
+  --color-text-muted:     var(--gray-700);
+  --color-text-subtle:    var(--gray-500);
+  --color-text-on-primary: var(--white);
+  --color-text-on-accent: var(--bidv-teal-900);
+  --color-bg:             var(--gray-100);
+  --color-surface:        var(--white);
+  --color-border:         var(--gray-300);
+  --color-divider:        var(--gray-200);
+  --color-focus:          var(--bidv-gold-500);
+
+  /* --- Chữ --- */
+  --font-sans: 'Roboto', 'Segoe UI', Arial, sans-serif;
+  --fs-display: clamp(40px, 7vw, 96px); /* màn chiếu */
+  --fs-h1: 28px;
+  --fs-h2: 22px;
+  --fs-h3: 18px;
+  --fs-body: 15px;
+  --fs-sm: 13px;
+  --fs-xs: 12px;
+  --fw-regular: 400; --fw-medium: 500; --fw-bold: 700;
+  --lh-tight: 1.25; --lh-body: 1.5;
+
+  /* --- Khoảng cách (lưới 4px) --- */
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px;
+  --sp-5: 20px; --sp-6: 24px; --sp-8: 32px; --sp-10: 40px; --sp-12: 48px;
+
+  /* --- Bo góc, đổ bóng --- */
+  --radius-sm: 6px;   /* tag, ô nhỏ */
+  --radius-md: 8px;   /* nút, ô nhập */
+  --radius-lg: 12px;  /* thẻ */
+  --radius-xl: 16px;  /* khung lớn */
+  --radius-pill: 999px;
+  --shadow-sm: 0 1px 2px rgba(0, 48, 47, .08);
+  --shadow-md: 0 4px 16px rgba(0, 48, 47, .10);
+  --shadow-lg: 0 12px 40px rgba(0, 48, 47, .16);
+
+  /* --- Kích thước điều khiển --- */
+  --control-h: 48px;     /* nút/ô nhập trên điện thoại — dễ bấm */
+  --control-h-sm: 36px;
+  --header-h: 64px;
+  --content-max: 720px;
+  --content-max-wide: 1200px;
+
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --dur: 160ms;
+}
